@@ -1,0 +1,13 @@
+# NetBeans and Ant
+/build/
+/dist/
+/nbproject/private/
+/nbbuild/
+/nbdist/
+# Java
+*.class
+*.log
+# System and Office temporary files
+.DS_Store
+Thumbs.db
+~$*
